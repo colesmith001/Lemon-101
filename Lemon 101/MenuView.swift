@@ -112,7 +112,20 @@ struct MenuView: View {
                     NavigationLink{
                         Reservation_form()
                     }label:{
-                        
+                        HStack{
+                            Image(systemName: "calendar")
+                                .font(.system(size: 28))
+                                .foregroundStyle(.white)
+                                .bold()
+                            Text("Reservations")
+                                .font(.system(size: 20))
+                                .foregroundStyle(.white)
+                                .bold()
+                        }
+                        .padding()
+                        .frame(maxWidth: .infinity)
+                        .background(.yellow.opacity(0.60))
+                        .clipShape(RoundedRectangle(cornerRadius: 20))
                     }
                     
                 }
