@@ -8,6 +8,13 @@
 import Playgrounds
 
 #Playground {
+    func add(a: Int, b: Int) -> Int {
+
+    return a + b
+
+    }
+
+    print(add(a: 3, b: 5))
     //Example 1
     
     func printWelcome() {
@@ -54,6 +61,7 @@ import Playgrounds
         }else {
             return "runninf late estimated time \(minutes) minutes"
         }
+        
     }
     print (deliveryStatus(minutes: 0))
     
