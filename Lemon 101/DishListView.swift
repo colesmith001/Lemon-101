@@ -27,20 +27,52 @@ struct DishListView: View {
         ),
         
         Dish(
-        name: "pancake",
-        category:"Breakfast",
-        price: 7.25,
-        description: "fluffy pancakes topped with butter and maple syrup",
-        imageName: "pancake"
+        name: "Choclate cake",
+        category:"Desserts",
+        price: 11.99,
+        description: "Nice chocolate cake with a chocolate syrup drizzle on it ",
+        imageName: "chocolate-cake"
         
         ),
         
         Dish(
-            name: "Greek salad",
-            category: "Salads",
-            price: 12.99,
-            description: "A classic Caesar salad featuring crisp Romaine lettuce leaves tossed with crunchy croutons and creamy dressing.",
-            imageName: "greek-salad",
+            name: "Coffee",
+            category: "Drinks",
+            price: 7.99,
+            description: "A nice coffee with your choice of sweetner or not made with naturally sourced cocoa beans",
+            imageName: "coffee",
+        ),
+        
+        Dish(
+            name: "Grilled Chicken",
+            category: "Main courses",
+            price: 16.99,
+            description: "Juicy grilled chicken breast seasoned with herbs and served with a side of roasted vegetables",
+            imageName: "grilled-chicken"
+        ),
+
+        Dish(
+            name: "Classic Cheeseburger",
+            category: "Main courses",
+            price: 14.50,
+            description: "A quarter-pound beef patty topped with melted cheddar, lettuce, tomato, and pickles on a toasted bun",
+            imageName: "classic-cheeseburger"
+        ),
+
+        Dish(
+            name: "Eggs Benedict",
+            category: "Breakfast",
+            price: 10.99,
+            description: "A stack of three warm buttermilk pancakes topped with butter and pure maple syrup",
+            imageName: "eggs-benedict"
+        ),
+
+        Dish(
+            name: "Bacon & Eggs",
+            category: "Breakfast",
+            price: 12.49,
+            description: "Two farm-fresh eggs cooked your way served with crispy smoked bacon and crispy hash browns",
+            imageName: "bacon-and-eggs"
         )
     ]
     
@@ -102,7 +134,7 @@ struct DishListView: View {
                     ScrollView {
                         LazyVGrid(columns: [GridItem(spacing:20), GridItem() ],spacing: 20){
                             ForEach(filteredDishes) { dish in
-                                VStack {
+                                VStack (alignment:.leading){
                                     Image(dish.imageName)
                                         .resizable()
                                         .scaledToFill()
