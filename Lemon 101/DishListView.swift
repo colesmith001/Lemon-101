@@ -134,26 +134,29 @@ struct DishListView: View {
                     ScrollView {
                         LazyVGrid(columns: [GridItem(spacing:20), GridItem() ],spacing: 20){
                             ForEach(filteredDishes) { dish in
-                                VStack (alignment:.leading){
-                                    Image(dish.imageName)
-                                        .resizable()
-                                        .scaledToFill()
-                                        .frame( height: 100)
-                                        .clipped()
-                                        .clipShape(RoundedRectangle(cornerRadius: 10))
-                                    
-                                    Text(dish.name)
-                                        .bold()
-                                    
-                                    Text(dish.description)
-                                        .lineLimit(2)
-                                        .multilineTextAlignment(.leading)
-                                    
-                                    Text("$\(dish.price,  specifier: "%.2f")")
-                                        .foregroundStyle(.green)
+                                NavigationLink(destination: DishDetailView(dish: dish)){
+                                    VStack (alignment:.leading){
+                                        Image(dish.imageName)
+                                            .resizable()
+                                            .scaledToFill()
+                                            .frame( height: 100)
+                                            .clipped()
+                                            .clipShape(RoundedRectangle(cornerRadius: 10))
                                         
-                                    
-                                    
+                                        Text(dish.name)
+                                            .bold()
+                                        
+                                        Text(dish.description)
+                                            .lineLimit(2)
+                                            .multilineTextAlignment(.leading)
+                                            .foregroundStyle(.black)
+                                        
+                                        Text("$\(dish.price,  specifier: "%.2f")")
+                                            .foregroundStyle(.green)
+                                            
+                                        
+                                        
+                                    }
                                 }
                             }
                                 

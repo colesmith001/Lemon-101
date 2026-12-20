@@ -11,13 +11,15 @@ import SwiftUI
 
 struct DishDetailView: View {
     //logic here
-    let dish = Dish(
-        name: "Greek salad",
-        category: "salads",
-        price: 12.99,
-        description: "A classic Caesar salad featuring crisp Romaine lettuce leaves tossed with crunchy croutons and creamy dressing.",
-        imageName: "greek-salad"
-    )
+    let dish:Dish
+    
+//    let dish = Dish(
+//        name: "Greek salad",
+//        category: "salads",
+//        price: 12.99,
+//        description: "A classic Caesar salad featuring crisp Romaine lettuce leaves tossed with crunchy croutons and creamy dressing.",
+//        imageName: "greek-salad"
+//    )
     
     var body: some View {
         ScrollView{
@@ -48,5 +50,5 @@ struct DishDetailView: View {
 }
 
 #Preview {
-    DishDetailView()
+//    DishDetailView()
 }
